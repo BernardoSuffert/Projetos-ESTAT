@@ -1,0 +1,87 @@
+,,VENDAS 2026,,,,,,,,,,
+Projeto,Nome do Projeto,Data da Venda,Faturamento Real,Valor do Contrato,Produto,Área,Público,Projeto Chave,Termo Aditivo,Dias Úteis,Assessor Vendas,Parcelas
+,Cliente Recorrente,01/01/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/02/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/03/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/04/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/05/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/06/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/07/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/08/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/09/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/10/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/11/2026,1100,1100,Webscrapping,Ciência de dados,,,,,,
+26001,Laboratório Alfa,02/01/2026,1500,1500,Relatório,Estatística,Acadêmico (B2C),,Não,13,Vinícius Melo,3
+26002,Banco Exemplo,02/08/2026,6000,6000,Dashboard,Ciência de dados,Empresarial (B2B),,Não,29,Fábio Nunes,3
+26003,Clínica Horizonte,26/01/2026,3200,3200,Relatório,Estatística,Acadêmico (B2C),,Não,23,Iara Campos,1
+26004,Associação Brasil Dados,06/05/2026,38000,38000,Relatório,Estatística,Acadêmico (B2C),,Não,37,Fábio Nunes,1
+26005,Hospital Central,14/11/2026,4800,4800,Relatório,Estatística,Acadêmico (B2C),,Não,40,Marina Costa,2
+26006,Instituto Aurora,21/06/2026,7500,7500,Webscrapping,Ciência de dados,Governo (B2G),,Não,13,Fábio Nunes,1
+26007,Agro Cerrado,08/08/2026,2400,2400,Dashboard,Ciência de dados,Empresarial (B2B),,Não,36,Vinícius Melo,3
+26008,Startup Beta,13/07/2026,6000,6000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,12,Vinícius Melo,3
+26009,Instituto Aurora,24/02/2026,1500,1500,Relatório,Estatística,Acadêmico (B2C),,Não,14,Rafael Dantas,1
+26010,Escola Nova Era,03/06/2026,1900,1900,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,23,Rafael Dantas,1
+26011,Laboratório Alfa,16/11/2026,1900,1900,Relatório,Estatística,Acadêmico (B2C),,Não,39,Caio Freitas,1
+26012,Hospital Central,01/02/2026,1900,1900,Dashboard,Ciência de dados,Empresarial (B2B),,Não,13,Iara Campos,3
+26013,Hospital Central,02/03/2026,6000,6000,Dashboard,Ciência de dados,Empresarial (B2B),,Não,15,Vinícius Melo,1
+26014,Rede Varejo Sul,13/01/2026,4000,4000,Relatório,Estatística,Acadêmico (B2C),,Não,33,Caio Freitas,1
+26015,Laboratório Alfa,06/06/2026,1900,1900,Relatório,Estatística,Acadêmico (B2C),,Não,10,Marina Costa,2
+26016,Banco Exemplo,07/07/2026,7500,7500,Webscrapping,Ciência de dados,Governo (B2G),,Não,28,Caio Freitas,2
+26017,Editora Saber,09/06/2026,12000,12000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,30,Marina Costa,3
+26018,Rede Varejo Sul,26/08/2026,850,850,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,40,Fábio Nunes,1
+26019,Associação Brasil Dados,26/10/2026,2400,2400,Dashboard,Ciência de dados,Empresarial (B2B),,Não,19,Iara Campos,1
+26020,Startup Beta,09/10/2026,4800,4800,Webscrapping,Ciência de dados,Governo (B2G),,Não,29,Fábio Nunes,3
+26021,Clínica Horizonte,25/06/2026,1900,1900,Webscrapping,Ciência de dados,Governo (B2G),,Não,13,Fábio Nunes,3
+26022,Startup Beta,27/02/2026,850,850,Relatório,Estatística,Acadêmico (B2C),,Não,39,Caio Freitas,3
+26023,Agro Cerrado,26/10/2026,12000,12000,Relatório,Estatística,Acadêmico (B2C),,Não,22,Caio Freitas,3
+26024,Pesquisa Saúde Viva,25/02/2026,9000,9000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,25,Rafael Dantas,2
+26025,Clínica Horizonte,28/11/2026,1900,1900,Webscrapping,Ciência de dados,Governo (B2G),,Não,40,Vinícius Melo,2
+26026,Cooperativa Verde,21/02/2026,12000,12000,Webscrapping,Ciência de dados,Governo (B2G),,Não,12,Marina Costa,2
+,,VENDAS 2025,,,,,,,,,,
+Projeto,Nome do Projeto,Data da Venda,Faturamento Real,Valor do Contrato,Produto,Área,Público,Projeto Chave,Termo Aditivo,Dias Úteis,Assessor Vendas,Parcelas
+,Cliente Recorrente,01/01/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/02/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/03/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/04/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/05/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/06/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/07/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/08/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/09/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/10/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/11/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+,Cliente Recorrente,01/12/2025,1100,1100,Webscrapping,Ciência de dados,,,,,,
+25001,Clínica Horizonte,09/04/2025,1500,1500,Relatório,Estatística,Acadêmico (B2C),,Não,34,Vinícius Melo,1
+25002,Agro Cerrado,22/12/2025,6000,6000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,36,Rafael Dantas,1
+25003,Pesquisa Saúde Viva,25/10/2025,6000,6000,Webscrapping,Ciência de dados,Governo (B2G),,Não,24,Rafael Dantas,2
+25004,Fundação Ciência,23/04/2025,38000,38000,Webscrapping,Ciência de dados,Governo (B2G),,Não,16,Iara Campos,1
+25005,Associação Brasil Dados,03/05/2025,6000,6000,Dashboard,Ciência de dados,Empresarial (B2B),,Não,33,Caio Freitas,1
+25006,Associação Brasil Dados,04/01/2025,2400,2400,Dashboard,Ciência de dados,Empresarial (B2B),,Não,24,Fábio Nunes,1
+25007,Editora Saber,19/06/2025,3200,3200,Webscrapping,Ciência de dados,Governo (B2G),,Não,23,Vinícius Melo,1
+25008,Startup Beta,07/05/2025,7500,7500,Relatório,Estatística,Acadêmico (B2C),,Não,29,Iara Campos,3
+25009,Fundação Ciência,10/07/2025,4000,4000,Relatório,Estatística,Acadêmico (B2C),,Não,26,Vinícius Melo,1
+25010,Cooperativa Verde,05/05/2025,6000,6000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,38,Rafael Dantas,3
+25011,Cooperativa Verde,19/06/2025,2800,2800,Relatório,Estatística,Acadêmico (B2C),,Não,20,Caio Freitas,2
+25012,Escola Nova Era,01/12/2025,9000,9000,Relatório,Estatística,Acadêmico (B2C),,Não,15,Caio Freitas,2
+25013,Laboratório Alfa,08/06/2025,6000,6000,Dashboard,Ciência de dados,Empresarial (B2B),,Não,11,Caio Freitas,3
+25014,Hospital Central,12/09/2025,3200,3200,Relatório,Estatística,Acadêmico (B2C),,Não,14,Caio Freitas,1
+25015,Fundação Ciência,17/04/2025,9000,9000,Webscrapping,Ciência de dados,Governo (B2G),,Não,15,Iara Campos,3
+25016,Rede Varejo Sul,04/09/2025,12000,12000,Webscrapping,Ciência de dados,Governo (B2G),,Não,18,Fábio Nunes,3
+25017,Fundação Ciência,14/05/2025,6000,6000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,28,Rafael Dantas,3
+25018,Agro Cerrado,02/04/2025,4000,4000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,34,Caio Freitas,1
+25019,Editora Saber,26/03/2025,1500,1500,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,28,Fábio Nunes,2
+25020,Agro Cerrado,16/09/2025,6000,6000,Relatório,Estatística,Acadêmico (B2C),,Não,21,Marina Costa,2
+25021,Clínica Horizonte,13/11/2025,4000,4000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,36,Rafael Dantas,2
+25022,Clínica Horizonte,25/07/2025,4000,4000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,30,Caio Freitas,3
+25023,Fundação Ciência,13/05/2025,2400,2400,Webscrapping,Ciência de dados,Governo (B2G),,Não,21,Caio Freitas,2
+25024,Rede Varejo Sul,19/11/2025,850,850,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,28,Marina Costa,3
+25025,Associação Brasil Dados,28/03/2025,7500,7500,Dashboard,Ciência de dados,Empresarial (B2B),,Não,16,Rafael Dantas,3
+25026,Editora Saber,03/04/2025,1200,1200,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,14,Iara Campos,2
+25027,Clínica Horizonte,27/06/2025,850,850,Webscrapping,Ciência de dados,Governo (B2G),,Não,36,Iara Campos,3
+25028,Banco Exemplo,14/05/2025,9000,9000,Dashboard,Ciência de dados,Empresarial (B2B),,Não,27,Caio Freitas,1
+25029,Startup Beta,07/07/2025,850,850,Relatório,Estatística,Acadêmico (B2C),,Não,32,Marina Costa,2
+25030,Associação Brasil Dados,12/04/2025,3200,3200,Webscrapping,Ciência de dados,Governo (B2G),,Não,19,Fábio Nunes,1
+25031,Associação Brasil Dados,22/02/2025,2800,2800,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,35,Fábio Nunes,2
+25032,Laboratório Alfa,01/09/2025,2400,2400,Relatório,Estatística,Acadêmico (B2C),,Não,30,Marina Costa,1
+25033,Clínica Horizonte,25/05/2025,4000,4000,Pesquisa de mercado,Estatística,Empresarial (B2B),,Não,24,Marina Costa,2
+25034,Clínica Horizonte,10/06/2025,2400,2400,Dashboard,Ciência de dados,Empresarial (B2B),,Não,36,Marina Costa,2

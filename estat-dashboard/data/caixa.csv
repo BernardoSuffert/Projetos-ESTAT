@@ -1,0 +1,351 @@
+data,tipo,categoria,valor,investimento_membro,especificacao
+2026-01-25,Entrada,Coleta de Dados,1500,,
+2026-03-01,Entrada,Coleta de Dados,3000,,
+2026-10-09,Entrada,Relatório acadêmico,1500,,
+2026-10-10,Entrada,Dashboard,1500,,
+2026-11-07,Entrada,Coleta de Dados,1200,,
+2026-01-20,Entrada,Coleta de Dados,850,,
+2026-11-03,Entrada,Consultoria,4500,,
+2026-05-11,Entrada,Coleta de Dados,600,,
+2026-03-19,Entrada,Coleta de Dados,850,,
+2026-02-22,Entrada,Consultoria,600,,
+2026-09-03,Entrada,Consultoria,850,,
+2026-10-02,Entrada,Consultoria,1200,,
+2026-04-22,Entrada,Coleta de Dados,600,,
+2026-11-02,Entrada,Relatório acadêmico,1200,,
+2026-08-31,Entrada,Relatório acadêmico,2400,,
+2026-08-20,Entrada,Consultoria,4500,,
+2026-02-15,Entrada,Dashboard,1500,,
+2026-06-23,Entrada,Relatório acadêmico,1200,,
+2026-11-04,Entrada,Consultoria,3000,,
+2026-10-31,Entrada,Relatório acadêmico,1500,,
+2026-03-29,Entrada,Dashboard,1500,,
+2026-04-04,Entrada,Coleta de Dados,2400,,
+2026-04-05,Entrada,Relatório acadêmico,3000,,
+2026-08-18,Entrada,Relatório acadêmico,1500,,
+2026-10-11,Entrada,Consultoria,1200,,
+2026-06-24,Entrada,Coleta de Dados,2400,,
+2026-03-10,Entrada,Coleta de Dados,3000,,
+2026-06-16,Entrada,Dashboard,850,,
+2026-03-27,Entrada,Coleta de Dados,600,,
+2026-11-19,Entrada,Coleta de Dados,850,,
+2026-06-18,Entrada,Relatório acadêmico,2400,,
+2026-08-14,Entrada,Consultoria,4500,,
+2026-01-24,Entrada,Coleta de Dados,850,,
+2026-05-28,Entrada,Dashboard,2400,,
+2026-02-16,Entrada,Consultoria,850,,
+2026-02-13,Entrada,Consultoria,2400,,
+2026-04-10,Entrada,Coleta de Dados,1500,,
+2026-09-22,Entrada,Relatório acadêmico,4500,,
+2026-08-12,Entrada,Dashboard,600,,
+2026-01-10,Entrada,Coleta de Dados,2400,,
+2026-02-28,Entrada,Relatório acadêmico,850,,
+2026-06-17,Entrada,Dashboard,1200,,
+2026-09-03,Entrada,Consultoria,1200,,
+2026-04-15,Entrada,Relatório acadêmico,600,,
+2026-07-01,Entrada,Relatório acadêmico,850,,
+2026-11-10,Entrada,Consultoria,4500,,
+2026-11-19,Entrada,Consultoria,1200,,
+2026-08-21,Entrada,Coleta de Dados,2400,,
+2026-10-01,Entrada,Consultoria,2400,,
+2026-02-13,Entrada,Relatório acadêmico,3000,,
+2026-02-08,Entrada,Relatório acadêmico,2400,,
+2026-02-22,Entrada,Relatório acadêmico,850,,
+2026-04-14,Entrada,Dashboard,600,,
+2026-11-11,Entrada,Dashboard,600,,
+2026-08-10,Entrada,Coleta de Dados,4500,,
+2026-05-19,Entrada,Consultoria,4500,,
+2026-09-14,Entrada,Relatório acadêmico,850,,
+2026-05-02,Entrada,Consultoria,4500,,
+2026-08-09,Entrada,Dashboard,4500,,
+2026-10-02,Entrada,Consultoria,4500,,
+2026-03-31,Entrada,Relatório acadêmico,3000,,
+2026-05-18,Entrada,Coleta de Dados,4500,,
+2026-05-09,Entrada,Dashboard,600,,
+2026-07-26,Entrada,Relatório acadêmico,2400,,
+2026-10-12,Entrada,Relatório acadêmico,1200,,
+2026-06-10,Entrada,Dashboard,850,,
+2026-08-17,Entrada,Consultoria,4500,,
+2026-01-10,Entrada,Relatório acadêmico,600,,
+2026-03-25,Entrada,Relatório acadêmico,850,,
+2026-11-18,Entrada,Relatório acadêmico,3000,,
+2026-07-15,Entrada,Consultoria,1500,,
+2026-03-01,Entrada,Dashboard,4500,,
+2026-01-07,Entrada,Coleta de Dados,1200,,
+2026-10-18,Entrada,Dashboard,3000,,
+2026-03-20,Entrada,Dashboard,1200,,
+2026-01-12,Entrada,Consultoria,3000,,
+2026-01-26,Entrada,Relatório acadêmico,1200,,
+2026-07-30,Entrada,Coleta de Dados,1500,,
+2026-08-03,Entrada,Relatório acadêmico,850,,
+2026-08-07,Entrada,Coleta de Dados,3000,,
+2026-03-11,Entrada,Coleta de Dados,2400,,
+2026-02-16,Entrada,Dashboard,3000,,
+2026-10-11,Entrada,Relatório acadêmico,600,,
+2026-05-20,Entrada,Consultoria,3000,,
+2026-03-31,Entrada,Relatório acadêmico,850,,
+2026-03-29,Entrada,Coleta de Dados,4500,,
+2026-11-27,Entrada,Dashboard,3000,,
+2026-03-12,Entrada,Consultoria,600,,
+2026-07-13,Entrada,Dashboard,850,,
+2026-10-25,Entrada,Dashboard,2400,,
+2026-06-19,Entrada,Relatório acadêmico,600,,
+2026-01-26,Entrada,Dashboard,2400,,
+2026-06-01,Entrada,Dashboard,1200,,
+2026-06-05,Entrada,Dashboard,600,,
+2026-05-24,Entrada,Dashboard,600,,
+2026-04-29,Entrada,Coleta de Dados,1500,,
+2026-08-31,Entrada,Dashboard,600,,
+2026-01-09,Entrada,Dashboard,3000,,
+2026-06-21,Entrada,Consultoria,3000,,
+2026-10-17,Entrada,Consultoria,600,,
+2026-11-11,Entrada,Coleta de Dados,850,,
+2026-01-29,Entrada,Coleta de Dados,1200,,
+2026-03-16,Entrada,Relatório acadêmico,3000,,
+2026-02-23,Entrada,Relatório acadêmico,4500,,
+2026-02-28,Entrada,Consultoria,2400,,
+2026-09-08,Entrada,Dashboard,2400,,
+2026-11-22,Entrada,Coleta de Dados,1200,,
+2026-01-19,Entrada,Relatório acadêmico,3000,,
+2026-06-15,Entrada,Consultoria,1500,,
+2026-04-05,Entrada,Relatório acadêmico,4500,,
+2026-08-06,Saída,Estatscore,-136.62,Sim,
+2026-04-06,Saída,Mimos,-90.41,,
+2026-07-22,Saída,Evento interno,-590.51,Sim,
+2026-10-11,Saída,Evento interno,-1332.04,,
+2026-11-22,Saída,Plataforma,-1297.96,Não,Assinatura de ferramenta
+2026-09-25,Saída,Capacitação,-776.15,Sim,
+2026-11-14,Saída,Evento interno,-1379.88,,
+2026-06-05,Saída,Plataforma,-874.79,,Assinatura de ferramenta
+2026-11-17,Saída,Plataforma,-2281.6,,Assinatura de ferramenta
+2026-10-31,Saída,Plataforma,-308.38,Não,Assinatura de ferramenta
+2026-05-16,Saída,Evento interno,-923.11,Sim,
+2026-10-25,Saída,Mimos,-380.69,Sim,
+2026-05-31,Saída,Estatscore,-460.79,Sim,
+2026-10-31,Saída,Plataforma,-203.83,,Assinatura de ferramenta
+2026-05-01,Saída,Evento externo,-418.6,,
+2026-10-18,Saída,Plataforma,-1992.9,,Assinatura de ferramenta
+2026-06-12,Saída,Plataforma,-730.89,Não,Assinatura de ferramenta
+2026-06-01,Saída,Terceirização de projeto,-1217.96,Não,
+2026-04-15,Saída,Evento externo,-1713.09,Sim,
+2026-02-21,Saída,Evento externo,-2446.24,Sim,
+2026-08-22,Saída,Plataforma,-692.98,Não,Assinatura de ferramenta
+2026-06-19,Saída,Terceirização de projeto,-2852.38,,
+2026-02-02,Saída,Plataforma,-196.08,Não,Assinatura de ferramenta
+2026-08-16,Saída,Evento externo,-460.18,Sim,
+2026-01-08,Saída,Capacitação,-702.07,Sim,
+2026-11-28,Saída,Plataforma,-656.65,,Assinatura de ferramenta
+2026-11-07,Saída,Investimento na sede,-107.84,Sim,
+2026-08-21,Saída,Plataforma,-441.07,Não,Assinatura de ferramenta
+2026-08-29,Saída,Plataforma,-1877.18,Não,Assinatura de ferramenta
+2026-10-27,Saída,Estatscore,-381.92,Sim,
+2026-01-30,Saída,Evento externo,-2403.16,Sim,
+2026-05-07,Saída,Mimos,-82.1,Sim,
+2026-10-23,Saída,Outro,-567.63,,
+2026-03-22,Saída,Terceirização de projeto,-1523.92,,
+2026-11-21,Saída,Evento interno,-693.07,,
+2026-06-19,Saída,Evento interno,-151.0,Sim,
+2026-07-15,Saída,Estatscore,-206.93,Sim,
+2026-05-18,Saída,Evento interno,-982.26,Sim,
+2026-08-03,Saída,Mimos,-220.47,,
+2026-10-27,Saída,Evento externo,-1998.83,Sim,
+2026-05-22,Saída,Terceirização de projeto,-3290.66,Não,
+2026-02-27,Saída,Mimos,-336.33,Sim,
+2026-03-08,Saída,Mimos,-337.06,Sim,
+2026-06-16,Saída,Capacitação,-232.21,,
+2026-01-31,Saída,Plataforma,-732.1,,Assinatura de ferramenta
+2026-04-21,Saída,Evento externo,-2427.89,Sim,
+2026-06-19,Saída,Plataforma,-2483.67,Não,Assinatura de ferramenta
+2026-01-23,Saída,Evento interno,-374.13,Sim,
+2026-11-01,Saída,Evento externo,-1632.23,Sim,
+2026-06-03,Saída,Mimos,-86.03,,
+2026-10-24,Saída,Terceirização de projeto,-2794.97,,
+2026-01-20,Saída,Plataforma,-2447.1,Não,Assinatura de ferramenta
+2026-01-20,Saída,Evento interno,-331.88,Sim,
+2026-10-12,Saída,Evento interno,-1108.28,,
+2026-08-10,Saída,Evento interno,-1292.37,,
+2026-05-03,Saída,Estatscore,-243.64,Sim,
+2026-07-09,Saída,Evento externo,-2783.74,Sim,
+2026-09-15,Saída,Outro,-597.35,,
+2026-08-24,Saída,Plataforma,-273.21,Não,Assinatura de ferramenta
+2026-02-25,Saída,Terceirização de projeto,-2850.56,,
+2026-07-29,Saída,Evento interno,-109.21,Sim,
+2026-03-17,Saída,Terceirização de projeto,-2814.45,Não,
+2026-01-29,Saída,Plataforma,-1638.51,,Assinatura de ferramenta
+2026-10-23,Saída,Mimos,-187.28,,
+2026-04-11,Saída,Evento interno,-871.89,Sim,
+2026-04-09,Saída,Evento interno,-827.75,Sim,
+2026-10-07,Saída,Mimos,-149.9,Sim,
+2026-03-11,Saída,Estatscore,-496.14,Sim,
+2026-07-06,Saída,Terceirização de projeto,-1360.34,,
+2026-05-11,Saída,Evento interno,-151.72,,
+2026-03-24,Saída,Plataforma,-1865.78,Não,Assinatura de ferramenta
+2026-11-09,Saída,Terceirização de projeto,-1003.16,,
+2026-02-23,Saída,Evento interno,-987.17,Sim,
+2026-02-10,Saída,Investimento na sede,-200.93,Sim,
+2026-11-16,Saída,Plataforma,-779.76,,Assinatura de ferramenta
+2026-09-29,Saída,Evento externo,-932.14,,
+2026-03-13,Saída,Capacitação,-846.08,Sim,
+2026-11-07,Saída,Evento externo,-3918.4,,
+2026-04-12,Saída,Outro,-155.42,,
+2026-07-14,Saída,Evento interno,-245.04,Sim,
+2026-11-12,Saída,Evento externo,-557.65,,
+2026-10-27,Saída,Outro,-589.06,,
+2026-08-22,Saída,Evento interno,-1387.06,Sim,
+2026-03-15,Saída,Plataforma,-2490.62,Não,Assinatura de ferramenta
+2026-02-17,Saída,Evento externo,-2979.46,Sim,
+2026-02-21,Saída,Plataforma,-1788.15,Não,Assinatura de ferramenta
+2026-11-12,Saída,Mimos,-286.03,,
+2026-11-16,Saída,Evento externo,-1713.6,,
+2026-05-13,Saída,Capacitação,-306.29,Sim,
+2026-01-18,Saída,Evento externo,-2337.74,Sim,
+2026-06-16,Saída,Estatscore,-308.79,,
+2026-11-24,Saída,Plataforma,-1640.74,Não,Assinatura de ferramenta
+2026-10-14,Saída,Terceirização de projeto,-2617.88,Não,
+2026-04-05,Saída,Evento externo,-1705.92,,
+2026-07-16,Saída,Outro,-494.18,,
+2026-06-12,Saída,Capacitação,-837.18,Sim,
+2026-02-10,Saída,Plataforma,-1862.07,Não,Assinatura de ferramenta
+2026-06-09,Saída,Evento interno,-643.45,Sim,
+2026-10-08,Saída,Terceirização de projeto,-2809.88,Não,
+2026-08-23,Saída,Mimos,-351.64,,
+2026-01-27,Saída,Terceirização de projeto,-2054.67,Não,
+2026-11-27,Saída,Outro,-372.73,,
+2026-09-20,Saída,Evento externo,-3415.42,Sim,
+2026-09-29,Saída,Plataforma,-1444.47,,Assinatura de ferramenta
+2026-02-13,Saída,Plataforma,-1704.6,Não,Assinatura de ferramenta
+2026-02-09,Saída,Evento interno,-1186.59,Sim,
+2026-02-24,Saída,Plataforma,-1776.13,Não,Assinatura de ferramenta
+2026-05-20,Saída,Evento interno,-755.78,Sim,
+2026-03-05,Saída,Plataforma,-1561.61,Não,Assinatura de ferramenta
+2026-01-16,Saída,Mimos,-362.68,Sim,
+2026-02-16,Saída,Plataforma,-878.01,Não,Assinatura de ferramenta
+2026-06-17,Saída,Evento interno,-513.32,Sim,
+2026-09-30,Saída,Terceirização de projeto,-3351.89,Não,
+2026-02-11,Saída,Outro,-252.23,,
+2026-08-22,Saída,Estatscore,-485.36,,
+2026-02-26,Saída,Evento interno,-603.95,Sim,
+2026-02-20,Saída,Evento externo,-3755.97,Sim,
+2026-03-21,Saída,Evento externo,-600.48,Sim,
+2026-04-07,Saída,Plataforma,-1253.65,Não,Assinatura de ferramenta
+2026-05-26,Saída,Plataforma,-793.38,Não,Assinatura de ferramenta
+2026-10-01,Saída,Evento interno,-494.43,Sim,
+2026-01-22,Saída,Evento externo,-2104.81,,
+2026-11-02,Saída,Evento interno,-1144.68,Sim,
+2026-03-11,Saída,Evento externo,-3380.93,,
+2026-09-03,Saída,Outro,-516.43,,
+2026-11-25,Saída,Mimos,-286.89,,
+2026-09-16,Saída,Terceirização de projeto,-935.46,Não,
+2026-07-25,Saída,Evento interno,-1150.06,,
+2026-08-03,Saída,Outro,-783.37,,
+2026-11-25,Saída,Terceirização de projeto,-3389.06,,
+2026-07-12,Saída,Evento interno,-1136.88,,
+2026-01-15,Saída,Plataforma,-810.5,Não,Assinatura de ferramenta
+2026-11-17,Saída,Evento interno,-784.46,,
+2026-06-25,Saída,Plataforma,-1863.59,Não,Assinatura de ferramenta
+2026-05-25,Saída,Terceirização de projeto,-3191.27,,
+2026-07-27,Saída,Outro,-279.85,,
+2026-07-21,Saída,Plataforma,-1324.51,Não,Assinatura de ferramenta
+2026-05-10,Saída,Evento interno,-298.11,Sim,
+2026-09-26,Saída,Outro,-463.0,,
+2026-03-28,Saída,Evento interno,-478.32,Sim,
+2026-07-28,Saída,Mimos,-184.88,,
+2026-05-20,Saída,Plataforma,-2354.78,,Assinatura de ferramenta
+2026-03-02,Saída,Estatscore,-551.62,Sim,
+2026-09-21,Saída,Terceirização de projeto,-3452.49,Não,
+2026-04-04,Saída,Evento externo,-1647.18,Sim,
+2026-08-28,Saída,Evento externo,-3860.79,,
+2026-11-01,Saída,Plataforma,-2101.22,Não,Assinatura de ferramenta
+2026-09-12,Saída,Plataforma,-1326.73,,Assinatura de ferramenta
+2026-05-18,Saída,Capacitação,-225.03,,
+2026-03-31,Saída,Evento interno,-918.42,Sim,
+2026-09-02,Saída,Plataforma,-1989.02,Não,Assinatura de ferramenta
+2026-03-30,Saída,Outro,-670.53,,
+2026-11-17,Saída,Terceirização de projeto,-2494.99,,
+2026-08-04,Saída,Evento interno,-1016.75,Sim,
+2026-07-19,Saída,Plataforma,-1275.46,,Assinatura de ferramenta
+2026-07-08,Saída,Evento interno,-554.03,Sim,
+2026-01-12,Saída,Evento interno,-1068.55,,
+2026-06-24,Saída,Outro,-221.4,,
+2026-04-01,Saída,Evento interno,-422.94,Sim,
+2026-03-06,Saída,Plataforma,-1324.79,Não,Assinatura de ferramenta
+2026-01-22,Saída,Capacitação,-233.77,,
+2026-07-03,Saída,Evento interno,-1274.58,Sim,
+2026-09-07,Saída,Investimento na sede,-352.93,,
+2026-08-03,Saída,Evento interno,-474.12,Sim,
+2026-11-23,Saída,Mimos,-51.34,Sim,
+2026-04-19,Saída,Plataforma,-2213.52,Não,Assinatura de ferramenta
+2026-01-15,Saída,Evento externo,-1419.33,Sim,
+2026-09-30,Saída,Evento interno,-416.93,,
+2026-11-17,Saída,Plataforma,-842.05,,Assinatura de ferramenta
+2026-04-19,Saída,Plataforma,-2013.94,Não,Assinatura de ferramenta
+2026-08-20,Saída,Mimos,-255.1,Sim,
+2026-08-07,Saída,Plataforma,-367.97,Não,Assinatura de ferramenta
+2026-09-10,Saída,Evento interno,-1245.35,,
+2026-05-23,Saída,Plataforma,-388.69,Não,Assinatura de ferramenta
+2026-04-06,Saída,Evento interno,-1108.98,Sim,
+2026-11-17,Saída,Plataforma,-1236.54,Não,Assinatura de ferramenta
+2026-07-19,Saída,Plataforma,-756.58,,Assinatura de ferramenta
+2026-02-21,Saída,Investimento na sede,-586.38,Sim,
+2026-06-16,Saída,Plataforma,-1829.24,,Assinatura de ferramenta
+2026-01-15,Saída,Mimos,-276.98,Sim,
+2026-03-19,Saída,Mimos,-396.39,,
+2026-03-25,Saída,Plataforma,-785.35,,Assinatura de ferramenta
+2026-08-05,Saída,Evento externo,-1463.59,Sim,
+2026-04-24,Saída,Mimos,-102.03,Sim,
+2026-05-09,Saída,Plataforma,-167.84,Não,Assinatura de ferramenta
+2026-06-05,Saída,Evento interno,-297.51,Sim,
+2026-05-21,Saída,Plataforma,-365.95,,Assinatura de ferramenta
+2026-06-02,Saída,Evento externo,-1563.13,Sim,
+2026-04-08,Saída,Outro,-746.96,,
+2026-04-17,Saída,Evento interno,-325.84,,
+2026-04-24,Saída,Evento interno,-1209.47,Sim,
+2026-09-15,Saída,Terceirização de projeto,-1271.9,Não,
+2026-09-16,Saída,Plataforma,-2180.88,Não,Assinatura de ferramenta
+2026-05-28,Saída,Evento interno,-740.36,Sim,
+2026-04-20,Saída,Plataforma,-1944.4,Não,Assinatura de ferramenta
+2026-06-16,Saída,Plataforma,-242.83,,Assinatura de ferramenta
+2026-04-09,Saída,Evento externo,-3125.18,Sim,
+2026-06-25,Saída,Evento externo,-1933.33,Sim,
+2026-01-24,Saída,Capacitação,-449.63,Sim,
+2026-05-07,Saída,Plataforma,-706.14,,Assinatura de ferramenta
+2026-10-27,Saída,Capacitação,-763.49,,
+2026-02-21,Saída,Outro,-720.82,,
+2026-06-09,Saída,Plataforma,-2350.11,Não,Assinatura de ferramenta
+2026-01-08,Saída,Evento interno,-996.28,Sim,
+2026-07-19,Saída,Plataforma,-845.27,Não,Assinatura de ferramenta
+2026-09-24,Saída,Evento interno,-1346.3,Sim,
+2026-02-17,Saída,Evento interno,-469.64,,
+2026-05-18,Saída,Investimento na sede,-694.76,,
+2026-07-15,Saída,Plataforma,-1018.02,Não,Assinatura de ferramenta
+2026-03-14,Saída,Terceirização de projeto,-2706.03,Não,
+2026-04-11,Saída,Evento externo,-3217.43,Sim,
+2026-02-19,Saída,Mimos,-251.75,Sim,
+2026-03-04,Saída,Outro,-89.48,,
+2026-08-10,Saída,Plataforma,-2230.24,Não,Assinatura de ferramenta
+2026-04-20,Saída,Plataforma,-2412.45,Não,Assinatura de ferramenta
+2026-07-01,Saída,Plataforma,-1921.22,Não,Assinatura de ferramenta
+2026-10-24,Saída,Mimos,-219.63,,
+2026-10-04,Saída,Plataforma,-1197.02,Não,Assinatura de ferramenta
+2026-04-17,Saída,Plataforma,-1082.79,,Assinatura de ferramenta
+2026-05-11,Saída,Plataforma,-1797.79,,Assinatura de ferramenta
+2026-06-01,Saída,Plataforma,-935.51,Não,Assinatura de ferramenta
+2026-05-03,Saída,Evento interno,-115.14,Sim,
+2026-07-16,Saída,Plataforma,-2478.8,Não,Assinatura de ferramenta
+2026-04-17,Saída,Evento interno,-534.43,Sim,
+2026-03-10,Saída,Estatscore,-419.95,Sim,
+2026-01-31,Saída,Plataforma,-2453.44,Não,Assinatura de ferramenta
+2026-05-03,Saída,Mimos,-275.48,Sim,
+2026-05-09,Saída,Outro,-758.28,,
+2026-07-28,Saída,Evento interno,-1393.77,Sim,
+2026-07-22,Saída,Mimos,-322.81,,
+2026-01-31,Saída,Evento interno,-1118.97,Sim,
+2026-02-09,Saída,Plataforma,-523.62,Não,Assinatura de ferramenta
+2026-09-14,Saída,Estatscore,-599.53,,
+2026-10-24,Saída,Plataforma,-1035.46,,Assinatura de ferramenta
+2026-06-15,Saída,Evento interno,-587.34,,
+2026-05-24,Saída,Evento interno,-711.26,,
+2026-09-13,Saída,Evento interno,-489.8,Sim,
+2026-05-16,Saída,Evento interno,-137.94,Sim,
+2026-04-16,Saída,Evento interno,-588.65,Sim,
+2026-02-09,Saída,Evento interno,-1404.68,,

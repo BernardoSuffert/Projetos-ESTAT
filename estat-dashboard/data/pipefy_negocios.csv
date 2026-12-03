@@ -1,0 +1,121 @@
+card_id,cliente,data_criacao,data_diagnostico,data_proposta,data_fechamento,data_perda,fase_atual,responsavel
+N001,Cliente 001,2025-12-22,2026-01-01,2026-01-12,2026-01-26,,Fechado,Fábio Nunes
+N002,Cliente 002,2025-12-31,2026-01-05,2026-01-15,2026-01-22,,Fechado,Wesley Farias
+N003,Cliente 003,2026-01-01,2026-01-05,2026-01-08,2026-01-28,,Fechado,Wesley Farias
+N004,Cliente 004,2025-12-26,2026-01-05,2026-01-18,,2026-01-13,Proposta,Gabriela Lins
+N005,Cliente 005,2026-01-05,2026-01-06,2026-01-15,2026-02-03,,Fechado,Gabriela Lins
+N006,Cliente 006,2026-01-05,,,,,Primeiro contato,Henrique Sales
+N007,Cliente 007,2026-01-09,2026-01-12,2026-01-27,2026-02-04,,Fechado,Wesley Farias
+N008,Cliente 008,2026-01-08,2026-01-16,2026-01-27,2026-02-05,,Fechado,Henrique Sales
+N009,Cliente 009,2026-01-15,2026-01-16,2026-01-28,2026-02-03,,Fechado,João Vidal
+N010,Cliente 010,2026-01-21,,,,2026-02-21,Primeiro contato,Wesley Farias
+N011,Cliente 011,2026-01-17,2026-01-23,2026-02-03,,,Proposta,João Vidal
+N012,Cliente 012,2026-01-20,2026-01-29,2026-02-07,,2026-02-16,Proposta,João Vidal
+N013,Cliente 013,2026-01-31,2026-02-02,2026-02-17,2026-02-27,,Fechado,Wesley Farias
+N014,Cliente 014,2026-02-06,2026-02-11,,,2026-03-09,Diagnóstico,João Vidal
+N015,Cliente 015,2026-02-11,2026-02-12,2026-02-22,,,Proposta,Rafael Dantas
+N016,Cliente 016,2026-02-10,2026-02-12,2026-02-26,2026-03-12,,Fechado,Gabriela Lins
+N017,Cliente 017,2026-02-09,2026-02-16,2026-02-28,2026-03-13,,Fechado,Henrique Sales
+N018,Cliente 018,2026-02-11,2026-02-17,,,2026-03-18,Diagnóstico,Henrique Sales
+N019,Cliente 019,2026-02-11,2026-02-18,2026-02-28,2026-03-19,,Fechado,Henrique Sales
+N020,Cliente 020,2026-02-15,2026-02-18,,,2026-03-06,Diagnóstico,João Vidal
+N021,Cliente 021,2026-02-19,,,,,Primeiro contato,João Vidal
+N022,Cliente 022,2026-02-18,2026-02-23,2026-03-05,2026-03-19,,Fechado,Wesley Farias
+N023,Cliente 023,2026-02-17,,,,2026-03-20,Primeiro contato,Gabriela Lins
+N024,Cliente 024,2026-02-22,,,,2026-03-19,Primeiro contato,Henrique Sales
+N025,Cliente 025,2026-02-26,2026-03-04,2026-03-10,2026-03-28,,Fechado,Gabriela Lins
+N026,Cliente 026,2026-02-28,2026-03-04,2026-03-11,2026-03-19,,Fechado,Henrique Sales
+N027,Cliente 027,2026-02-28,2026-03-09,2026-03-21,2026-03-25,,Fechado,Henrique Sales
+N028,Cliente 028,2026-03-07,,,,,Primeiro contato,Gabriela Lins
+N029,Cliente 029,2026-03-07,2026-03-13,2026-03-20,2026-04-04,,Fechado,Fábio Nunes
+N030,Cliente 030,2026-03-15,2026-03-16,2026-03-19,2026-04-02,,Fechado,Gabriela Lins
+N031,Cliente 031,2026-03-15,2026-03-19,2026-03-23,,,Proposta,Henrique Sales
+N032,Cliente 032,2026-03-17,2026-03-23,2026-03-31,,2026-04-10,Proposta,Fábio Nunes
+N033,Cliente 033,2026-03-21,2026-03-26,2026-04-03,2026-04-13,,Fechado,Fábio Nunes
+N034,Cliente 034,2026-03-21,2026-03-26,2026-03-31,,2026-04-30,Proposta,Gabriela Lins
+N035,Cliente 035,2026-03-29,2026-03-31,2026-04-14,2026-04-25,,Fechado,Rafael Dantas
+N036,Cliente 036,2026-03-29,,,,,Primeiro contato,Henrique Sales
+N037,Cliente 037,2026-03-29,2026-04-01,,,,Diagnóstico,Rafael Dantas
+N038,Cliente 038,2026-03-25,2026-04-02,2026-04-16,,,Proposta,Wesley Farias
+N039,Cliente 039,2026-03-31,2026-04-06,,,,Diagnóstico,Henrique Sales
+N040,Cliente 040,2026-04-04,2026-04-07,2026-04-22,,2026-04-28,Proposta,Henrique Sales
+N041,Cliente 041,2026-04-07,2026-04-08,2026-04-22,2026-05-02,,Fechado,Henrique Sales
+N042,Cliente 042,2026-04-02,2026-04-09,,,,Diagnóstico,Rafael Dantas
+N043,Cliente 043,2026-04-17,,,,,Primeiro contato,Fábio Nunes
+N044,Cliente 044,2026-04-16,,,,,Primeiro contato,Henrique Sales
+N045,Cliente 045,2026-04-13,2026-04-22,2026-04-25,2026-05-12,,Fechado,Gabriela Lins
+N046,Cliente 046,2026-04-16,2026-04-24,2026-05-05,2026-05-22,,Fechado,Gabriela Lins
+N047,Cliente 047,2026-04-23,2026-04-28,2026-05-10,,2026-05-09,Proposta,Henrique Sales
+N048,Cliente 048,2026-04-26,2026-04-29,,,,Diagnóstico,Gabriela Lins
+N049,Cliente 049,2026-04-30,2026-05-04,2026-05-09,2026-05-12,,Fechado,Fábio Nunes
+N050,Cliente 050,2026-04-30,2026-05-07,2026-05-16,2026-05-29,,Fechado,Fábio Nunes
+N051,Cliente 051,2026-05-01,2026-05-11,2026-05-18,2026-05-26,,Fechado,Henrique Sales
+N052,Cliente 052,2026-05-11,,,,2026-06-09,Primeiro contato,João Vidal
+N053,Cliente 053,2026-05-13,2026-05-15,2026-05-26,2026-05-29,,Fechado,Gabriela Lins
+N054,Cliente 054,2026-05-06,2026-05-15,2026-05-22,2026-05-29,,Fechado,Wesley Farias
+N055,Cliente 055,2026-05-08,2026-05-18,2026-05-26,,2026-05-29,Proposta,João Vidal
+N056,Cliente 056,2026-05-18,2026-05-20,2026-05-24,2026-06-10,,Fechado,João Vidal
+N057,Cliente 057,2026-05-13,2026-05-21,2026-06-03,2026-06-22,,Fechado,Rafael Dantas
+N058,Cliente 058,2026-05-12,2026-05-21,2026-05-26,,2026-06-19,Proposta,Gabriela Lins
+N059,Cliente 059,2026-05-15,2026-05-21,,,2026-06-17,Diagnóstico,Wesley Farias
+N060,Cliente 060,2026-05-21,2026-05-22,2026-05-28,,2026-06-21,Proposta,Henrique Sales
+N061,Cliente 061,2026-05-14,2026-05-22,2026-06-02,,,Proposta,João Vidal
+N062,Cliente 062,2026-05-16,2026-05-22,2026-06-06,2026-06-09,,Fechado,Henrique Sales
+N063,Cliente 063,2026-05-23,2026-05-26,2026-05-31,,2026-07-02,Proposta,Wesley Farias
+N064,Cliente 064,2026-05-22,2026-05-27,2026-06-05,,,Proposta,Wesley Farias
+N065,Cliente 065,2026-05-18,2026-05-27,2026-06-06,2026-06-21,,Fechado,João Vidal
+N066,Cliente 066,2026-05-25,,,,2026-07-04,Primeiro contato,Wesley Farias
+N067,Cliente 067,2026-05-22,2026-06-01,2026-06-05,2026-06-17,,Fechado,João Vidal
+N068,Cliente 068,2026-05-27,2026-06-03,2026-06-07,,,Proposta,João Vidal
+N069,Cliente 069,2026-05-31,2026-06-04,,,2026-06-30,Diagnóstico,Fábio Nunes
+N070,Cliente 070,2026-06-06,2026-06-08,2026-06-15,2026-06-17,,Fechado,Fábio Nunes
+N071,Cliente 071,2026-06-07,,,,2026-07-07,Primeiro contato,João Vidal
+N072,Cliente 072,2026-06-07,2026-06-08,2026-06-16,,2026-06-23,Proposta,Rafael Dantas
+N073,Cliente 073,2026-06-07,,,,2026-06-24,Primeiro contato,João Vidal
+N074,Cliente 074,2026-06-10,2026-06-18,,,2026-07-12,Diagnóstico,Rafael Dantas
+N075,Cliente 075,2026-06-21,2026-06-24,2026-07-04,2026-07-13,,Fechado,Wesley Farias
+N076,Cliente 076,2026-06-22,,,,2026-07-26,Primeiro contato,Gabriela Lins
+N077,Cliente 077,2026-06-24,2026-06-25,2026-07-01,,2026-07-15,Proposta,Fábio Nunes
+N078,Cliente 078,2026-07-05,2026-07-06,2026-07-20,,2026-07-22,Proposta,João Vidal
+N079,Cliente 079,2026-07-02,2026-07-06,2026-07-18,2026-08-07,,Fechado,João Vidal
+N080,Cliente 080,2026-07-07,,,,2026-07-19,Primeiro contato,Rafael Dantas
+N081,Cliente 081,2026-06-30,2026-07-10,2026-07-16,,2026-08-09,Proposta,Wesley Farias
+N082,Cliente 082,2026-07-07,2026-07-13,2026-07-18,,,Proposta,João Vidal
+N083,Cliente 083,2026-07-20,2026-07-23,2026-08-02,2026-08-21,,Fechado,Fábio Nunes
+N084,Cliente 084,2026-07-19,2026-07-24,2026-08-07,2026-08-25,,Fechado,Gabriela Lins
+N085,Cliente 085,2026-07-17,2026-07-24,2026-07-30,2026-08-13,,Fechado,Henrique Sales
+N086,Cliente 086,2026-07-23,2026-07-27,2026-08-08,,,Proposta,Fábio Nunes
+N087,Cliente 087,2026-07-31,2026-08-03,2026-08-14,,,Proposta,Rafael Dantas
+N088,Cliente 088,2026-07-31,2026-08-04,2026-08-07,,,Proposta,Gabriela Lins
+N089,Cliente 089,2026-07-28,2026-08-05,,,2026-08-18,Diagnóstico,Wesley Farias
+N090,Cliente 090,2026-07-29,2026-08-05,2026-08-12,2026-08-15,,Fechado,João Vidal
+N091,Cliente 091,2026-07-28,,,,,Primeiro contato,Fábio Nunes
+N092,Cliente 092,2026-08-02,2026-08-07,,,2026-08-30,Diagnóstico,Wesley Farias
+N093,Cliente 093,2026-08-14,2026-08-18,2026-08-30,,2026-09-16,Proposta,Wesley Farias
+N094,Cliente 094,2026-08-08,2026-08-18,2026-08-30,2026-09-09,,Fechado,João Vidal
+N095,Cliente 095,2026-08-14,2026-08-18,2026-08-26,,2026-09-14,Proposta,João Vidal
+N096,Cliente 096,2026-08-24,2026-08-28,2026-09-08,2026-09-17,,Fechado,João Vidal
+N097,Cliente 097,2026-08-26,2026-08-31,2026-09-11,2026-09-19,,Fechado,Henrique Sales
+N098,Cliente 098,2026-08-29,2026-08-31,2026-09-08,,,Proposta,Wesley Farias
+N099,Cliente 099,2026-08-30,2026-08-31,2026-09-11,,2026-09-17,Proposta,Rafael Dantas
+N100,Cliente 100,2026-08-23,2026-09-02,,,,Diagnóstico,Gabriela Lins
+N101,Cliente 101,2026-08-30,,,,,Primeiro contato,Fábio Nunes
+N102,Cliente 102,2026-08-27,2026-09-04,,,,Diagnóstico,João Vidal
+N103,Cliente 103,2026-09-05,2026-09-08,2026-09-22,,,Proposta,Rafael Dantas
+N104,Cliente 104,2026-09-05,2026-09-09,2026-09-22,,,Proposta,Fábio Nunes
+N105,Cliente 105,2026-09-10,2026-09-11,,,,Diagnóstico,Fábio Nunes
+N106,Cliente 106,2026-09-09,2026-09-15,,,2026-10-01,Diagnóstico,Gabriela Lins
+N107,Cliente 107,2026-09-17,2026-09-22,2026-09-29,2026-10-04,,Fechado,Fábio Nunes
+N108,Cliente 108,2026-09-19,,,,2026-10-28,Primeiro contato,Rafael Dantas
+N109,Cliente 109,2026-09-18,,,,2026-10-05,Primeiro contato,João Vidal
+N110,Cliente 110,2026-09-29,2026-10-05,2026-10-09,,2026-10-19,Proposta,Henrique Sales
+N111,Cliente 111,2026-10-07,2026-10-08,2026-10-22,2026-10-27,,Fechado,Rafael Dantas
+N112,Cliente 112,2026-10-10,2026-10-16,,,,Diagnóstico,Henrique Sales
+N113,Cliente 113,2026-10-15,2026-10-21,2026-10-25,2026-11-06,,Fechado,Gabriela Lins
+N114,Cliente 114,2026-10-21,2026-10-26,2026-10-29,,,Proposta,Wesley Farias
+N115,Cliente 115,2026-10-18,,,,,Primeiro contato,Gabriela Lins
+N116,Cliente 116,2026-10-28,,,,,Primeiro contato,Gabriela Lins
+N117,Cliente 117,2026-10-29,,,,,Primeiro contato,Rafael Dantas
+N118,Cliente 118,2026-10-30,,,,,Primeiro contato,João Vidal
+N119,Cliente 119,2026-11-02,2026-11-05,,,,Diagnóstico,João Vidal
+N120,Cliente 120,2026-10-28,,,,,Primeiro contato,Henrique Sales

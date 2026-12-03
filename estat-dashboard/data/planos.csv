@@ -1,0 +1,10 @@
+id,objetivo_id,nome,diretoria,meta_pe,prazo_pe,situacao,validado,observacao
+1.1,1,Calendário de eventos de integração,Gestão,,Dez/26,,Sim,
+1.2,1,Programa de reconhecimento,Gestão,,Dez/26,,Sim,
+1.3,1,Trilha de liderança,Presidência,,Dez/26,,Sim,
+2.1,2,Padronização de escopos e propostas,Negócios,,Dez/26,,Sim,
+2.2,2,Rotina de acompanhamento de métricas,Presidência,,Dez/26,,Sim,
+2.3,2,Documentação de processos de projeto,Projetos,,Dez/26,,Sim,
+3.1,3,Nova carta de serviços,Projetos,,Dez/26,,Sim,
+3.2,3,Prospecção ativa no mercado empresarial,Negócios,,Dez/26,,Sim,
+3.3,3,Campanhas de marketing digital,Negócios,,Dez/26,,Sim,

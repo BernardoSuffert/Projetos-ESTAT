@@ -1,0 +1,8 @@
+indicador,tipo,alcancado,meta,unidade,atualizado_em
+Faturamento,essencial,150000,250000,moeda,2026-11-06
+CSAT,essencial,4.5,4,numero,2026-11-06
+Tempo de permanência no MEJ,essencial,58,50,numero,2026-11-06
+Engajamento com o MEJ,essencial,62,75,numero,2026-11-06
+Políticas de Diversidade e Inclusão,complementar,1,1,numero,2026-11-06
+Faturamento colaborativo,complementar,12000,8880,moeda,2026-11-06
+Projetos de impacto,complementar,0,1,numero,2026-11-06

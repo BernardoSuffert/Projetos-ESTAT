@@ -1,0 +1,52 @@
+card_id,projeto,data_inicio,data_encerramento,tipo_encerramento,gerente,executores,fase_atual
+P001,Projeto 001,2026-01-05,2026-03-17,concluido,Carla,Olivia; Maria; Renan; Sofia,Concluído
+P002,Projeto 002,2026-01-08,2026-02-23,concluido,Gabi,Thiago; Nicolas; Lucas; Renan,Concluído
+P003,Projeto 003,2026-01-14,2026-03-24,concluido,Ana,Pedro; Lucas,Concluído
+P004,Projeto 004,2026-01-15,2026-02-19,concluido,Ana,Maria; Sofia,Concluído
+P005,Projeto 005,2026-01-22,2026-04-11,concluido,Hugo,Davi; Renan; Karen; Thiago,Concluído
+P006,Projeto 006,2026-01-26,2026-03-07,concluido,Hugo,Vitor; Davi; Renan; Lucas,Concluído
+P007,Projeto 007,2026-01-30,2026-04-28,cancelado,Ana,Sofia; Maria,Encerrado
+P008,Projeto 008,2026-01-31,2026-04-06,concluido,Bruno,Nicolas; Maria; Renan; Davi,Concluído
+P009,Projeto 009,2026-01-31,2026-04-01,concluido,Felipe,Vitor; Nicolas; Sofia; Renan,Concluído
+P010,Projeto 010,2026-02-08,2026-03-30,concluido,Ana,Rafa; Breno,Concluído
+P011,Projeto 011,2026-02-12,2026-04-20,concluido,Bruno,Nicolas; Breno,Concluído
+P012,Projeto 012,2026-02-12,2026-05-09,concluido,Bruno,Vitor; Renan; Joao,Concluído
+P013,Projeto 013,2026-02-13,2026-03-24,concluido,Bruno,Isa; Maria,Concluído
+P014,Projeto 014,2026-03-01,2026-05-17,concluido,Ana,Karen; Vitor,Concluído
+P015,Projeto 015,2026-03-16,2026-04-21,concluido,Bruno,Isa; Renan; Olivia,Concluído
+P016,Projeto 016,2026-03-18,2026-06-04,concluido,Gabi,Breno; Vitor; Sofia; Joao,Concluído
+P017,Projeto 017,2026-03-24,2026-06-22,concluido,Diego,Isa; Rafa; Karen,Concluído
+P018,Projeto 018,2026-03-27,2026-05-14,concluido,Gabi,Karen; Maria; Rafa; Renan,Concluído
+P019,Projeto 019,2026-03-28,2026-05-03,concluido,Ana,Nicolas; Olivia; Breno; Renan,Concluído
+P020,Projeto 020,2026-04-03,2026-06-28,concluido,Bruno,Laura; Nicolas,Concluído
+P021,Projeto 021,2026-04-05,2026-05-30,concluido,Carla,Vitor; Maria; Davi; Rafa,Concluído
+P022,Projeto 022,2026-04-05,2026-05-08,concluido,Elisa,Davi; Rafa,Concluído
+P023,Projeto 023,2026-04-09,2026-05-14,concluido,Felipe,Rafa; Isa,Concluído
+P024,Projeto 024,2026-04-23,2026-07-10,concluido,Ana,Lucas; Davi; Olivia,Concluído
+P025,Projeto 025,2026-04-30,2026-06-23,concluido,Hugo,Davi; Rafa,Concluído
+P026,Projeto 026,2026-05-08,2026-08-06,concluido,Carla,Isa; Joao; Thiago; Maria,Concluído
+P027,Projeto 027,2026-05-17,2026-07-22,concluido,Hugo,Olivia; Laura; Karen,Concluído
+P028,Projeto 028,2026-05-18,2026-07-08,concluido,Elisa,Renan; Laura,Concluído
+P029,Projeto 029,2026-05-26,2026-08-01,concluido,Gabi,Pedro; Breno; Olivia,Concluído
+P030,Projeto 030,2026-05-30,2026-07-06,concluido,Felipe,Davi; Rafa,Concluído
+P031,Projeto 031,2026-06-01,2026-06-27,concluido,Diego,Isa; Rafa; Sofia,Concluído
+P032,Projeto 032,2026-06-02,2026-08-09,concluido,Elisa,Pedro; Laura; Renan; Thiago,Concluído
+P033,Projeto 033,2026-06-05,2026-08-23,concluido,Gabi,Karen; Renan,Concluído
+P034,Projeto 034,2026-06-13,2026-08-09,concluido,Gabi,Nicolas; Sofia; Isa; Davi,Concluído
+P035,Projeto 035,2026-06-15,2026-08-30,concluido,Diego,Joao; Breno; Karen,Concluído
+P036,Projeto 036,2026-06-25,2026-09-10,concluido,Elisa,Breno; Isa; Renan,Concluído
+P037,Projeto 037,2026-06-26,2026-09-09,concluido,Carla,Karen; Nicolas; Rafa,Concluído
+P038,Projeto 038,2026-06-28,2026-09-03,concluido,Carla,Thiago; Isa; Olivia; Vitor,Concluído
+P039,Projeto 039,2026-06-29,2026-08-03,concluido,Carla,Maria; Karen; Rafa; Olivia,Concluído
+P040,Projeto 040,2026-07-17,2026-10-11,concluido,Bruno,Rafa; Karen; Maria,Concluído
+P041,Projeto 041,2026-08-11,2026-10-23,concluido,Elisa,Vitor; Olivia; Lucas; Thiago,Concluído
+P042,Projeto 042,2026-08-22,2026-10-11,concluido,Bruno,Joao; Sofia,Concluído
+P043,Projeto 043,2026-08-23,2026-09-27,concluido,Felipe,Davi; Karen,Concluído
+P044,Projeto 044,2026-08-28,2026-09-24,concluido,Felipe,Lucas; Sofia; Maria,Concluído
+P045,Projeto 045,2026-08-28,2026-10-05,concluido,Ana,Maria; Sofia; Karen; Rafa,Concluído
+P046,Projeto 046,2026-09-12,,,Ana,Vitor; Pedro; Isa,Em execução
+P047,Projeto 047,2026-09-24,2026-10-26,cancelado,Ana,Rafa; Nicolas; Olivia,Encerrado
+P048,Projeto 048,2026-09-27,,,Ana,Sofia; Karen; Breno; Maria,Em execução
+P049,Projeto 049,2026-10-12,,,Diego,Maria; Lucas,Em execução
+P050,Projeto 050,2026-10-31,,,Elisa,Laura; Olivia,Em execução
+P051,Projeto 051,2026-11-06,,,Hugo,Vitor; Laura; Lucas,Em execução

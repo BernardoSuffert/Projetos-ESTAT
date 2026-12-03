@@ -1,0 +1,13 @@
+id,nome,descricao,diretoria,plano_id,responsavel,prazo,status,prioridade,criado_em,data_conclusao
+1,Organizar assembleia de dezembro,,Gestão,2.1,Ana Ribeiro,2026-10-20,Concluída,Média,2026-10-01,2026-10-18
+2,Revisar manual de cargos,,Gestão,2.3,Diego Fontes,2026-11-09,Em andamento,Média,2026-10-05,
+3,Montar trilha de capacitação,,Presidência,2.2,Gabriela Lins,2026-11-03,Em andamento,Alta,2026-10-10,
+4,Atualizar banco de propostas,,Projetos,2.2,João Vidal,2026-10-25,Concluída,Média,2026-10-02,2026-10-24
+5,Campanha de indicação de clientes,,Projetos,3.1,Marina Costa,2026-11-10,Em andamento,Média,2026-10-12,
+6,Pesquisa de clima do semestre,,Vice-Presidência,2.2,Paulo Reis,2026-11-20,Não iniciada,Baixa,2026-10-20,
+7,Padronizar escopo de relatório,,Projetos,2.2,Sofia Andrade,2026-10-30,Concluída,Alta,2026-10-05,2026-10-29
+8,Reunião com parceiro institucional,,Negócios,2.1,Vinícius Melo,2026-11-02,Em andamento,Alta,2026-10-15,
+9,Planejar evento de integração,,Negócios,2.1,Alice Monteiro,2026-11-07,Em andamento,Média,2026-10-18,
+10,Mapear novos produtos,,Projetos,1.3,Débora Ramos,2026-11-25,Não iniciada,Média,2026-10-25,
+11,Atualizar paperwork,,Gestão,,Gustavo Neri,2026-11-12,Em andamento,Baixa,2026-10-28,
+12,Calendário de posts,,Negócios,,Júlia Serra,2026-10-28,Concluída,Média,2026-10-20,2026-10-27
